@@ -1,0 +1,21 @@
+{
+   "name": "personal-api-server",
+  "version": "1.0.0",
+  "description": "个人API服务器（用户管理+博客文章）",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"使用Postman测试API端点\" && exit 0"
+  },
+  "keywords": ["express", "api", "rest", "blog", "users"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
